@@ -33,3 +33,7 @@ Schemes: `CaptiveAI` (Simulator und CI, ohne Hotspot-Provider) und `CaptiveAI-De
 ## Stand
 
 Phasen 1 bis 11 sind umgesetzt (siehe `docs/spikes.md`). Offen sind die Punkte, die Hardware und das Hotspot-Entitlement brauchen: `docs/device-test-checklist.md`.
+
+## Lizenz
+
+Privates Forschungs- und Schulungsprojekt. Für die eigenen Beiträge gilt die [MIT-Lizenz](LICENSE).
